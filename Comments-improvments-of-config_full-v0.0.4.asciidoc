@@ -78,7 +78,8 @@ image:
         # If a QR code direct to the session gallery should be printed.
         qr_code_enabled: true
         # The link to the gallery. %%uuid%% will be modified with the unique identifier.
-        qr_code_session_link: "http://ukoomaton.uml.fr/gifs/%%uuid%%"
+        # The %%uuid%% can be used like a param. or path in URL.
+        qr_code_session_link: "http://domain.fr/"
         # Change the size of the QR code. Be carreful with this option.
         # Change only if you have changed the number of taken picture or if you
         # are sure of what you're doing :)
